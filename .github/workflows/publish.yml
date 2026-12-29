@@ -1,0 +1,45 @@
+# Turns the files on the `incoming` branch into a release. They arrive there already built,
+# tested and signed.
+name: publish
+on:
+  push:
+    branches: [incoming]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      # Named by its exact contents, so nobody can swap in another version later.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Make the release
+        run: |
+          tag=$(cat tag.txt)
+          [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Not a version: $tag"; exit 1; }
+          sha256sum -c ./*.sha256
+          # A finished release is never changed. Half of one, from a failed run, starts again.
+          if draft=$(gh release view "$tag" --json isDraft --jq .isDraft 2>/dev/null); then
+            [ "$draft" = true ] || { echo "$tag is already published."; exit 1; }
+            gh release delete "$tag" --yes
+          fi
+          last=$(gh release view --json tagName --jq .tagName 2>/dev/null || echo v0.0.0)
+          if [ "$(printf '%s\n' "$last" "$tag" | sort -V | tail -1)" != "$tag" ]; then
+            echo "$tag is older than $last."; exit 1
+          fi
+          # Stays a draft until every file is there, so nobody ever sees half of it.
+          gh release create "$tag" ./*.exe ./*.sha256 latest.json --draft --target main --title "${tag#v}" --notes-file notes.md
+          gh release edit "$tag" --draft=false --latest
+      - name: Clear away
+        run: gh api -X DELETE "repos/$GH_REPO/git/refs/heads/incoming"
