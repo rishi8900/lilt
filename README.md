@@ -4,7 +4,8 @@
 
 <p align="center">
   <a href="../../releases/latest/download/lilt.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="images/download-dark.png"><img src="images/download.png" width="212" alt="Download"></picture></a><br>
-  Free. About 1 MB. Windows 10 and 11.
+  Free. About 1 MB. Windows 10 and 11.<br>
+  On a Mac? Try the <a href="../../releases/latest/download/Lilt-mac.zip">first Mac version</a>.
 </p>
 
 <br>
@@ -39,6 +40,21 @@
 > [!NOTE]
 > Windows may say it doesn't know the publisher, because Lilt isn't signed yet. Press **More info**, then **Run anyway**, but only for a copy from this page.
 
+<details>
+<summary><b>On a Mac</b></summary>
+<br>
+
+For Macs with Apple silicon and macOS 14 or newer. This is a first version, tested on Macs but not yet in daily use, so expect a rough edge or two. It has a window of its own instead of sitting inside Spotify's.
+
+1. **[Download it](../../releases/latest/download/Lilt-mac.zip),** open the zip and move Lilt to Applications.
+2. **Open Lilt.** The Mac says it can't check it, because Lilt isn't registered with Apple. Press **Done**.
+3. **Go to System Settings, Privacy & Security.** Near the bottom, press **Open Anyway** next to Lilt, but only for a copy from this page. On macOS 14, right-click Lilt and choose **Open** instead.
+4. **Play something in Spotify.** When the Mac asks whether Lilt may control Spotify, press **Allow**. That's how it knows which song is playing.
+
+The Mac version doesn't update itself yet, and sends no reports. To get a newer one, download it here again. To remove it, put Lilt in the Bin.
+
+</details>
+
 ## Questions
 
 <details>
@@ -56,7 +72,7 @@ While lyrics are showing, the song's title, artist, album and length go to lyric
 <details>
 <summary><b>How does it update?</b></summary>
 <br>
-By itself, while the lyrics are closed. You can choose to be asked first. <a href="CHANGELOG.md">What's new</a>.
+On Windows by itself, while the lyrics are closed. You can choose to be asked first. <a href="CHANGELOG.md">What's new</a>.
 </details>
 
 <details>
@@ -68,7 +84,7 @@ In full screen: <kbd>Space</kbd> plays or pauses, <kbd>←</kbd> and <kbd>→</k
 <details>
 <summary><b>How do I remove it?</b></summary>
 <br>
-In Windows Settings, under Apps.
+In Windows Settings, under Apps. On a Mac, put Lilt in the Bin.
 </details>
 
 <br>

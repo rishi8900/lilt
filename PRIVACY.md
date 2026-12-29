@@ -1,5 +1,7 @@
 # What Lilt sends
 
+The Mac version only does the first of these. It doesn't look for new versions and sends no reports.
+
 ## To find lyrics and covers
 
 While lyrics are showing, it sends the song's title, artist, album and length to the lyrics and cover services. For the words it asks [LRCLIB](https://lrclib.net). For the cover it asks Spotify, and if Spotify has none, Apple's public search. It needs this to work. It keeps no record of what you play.
