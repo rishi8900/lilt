@@ -3,9 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest/download/lilt.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="images/download-dark.png"><img src="images/download.png" width="212" alt="Download"></picture></a><br>
-  Free. About 1 MB. Windows 10 and 11.<br>
-  On a Mac? Try the <a href="../../releases/latest/download/Lilt-mac.zip">first Mac version</a>.
+  <a href="../../releases/latest/download/lilt.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="images/download-windows-dark.png"><img src="images/download-windows.png" width="260" alt="Download for Windows"></picture></a>
+  <a href="../../releases/latest/download/Lilt-mac.zip"><picture><source media="(prefers-color-scheme: dark)" srcset="images/download-mac-dark.png"><img src="images/download-mac.png" width="260" alt="Download for Mac"></picture></a><br>
+  Free. About 1 MB. Windows 10 and 11, or a Mac with Apple silicon and macOS 14 or newer.<br>
+  New on a Mac? <a href="#get-started">See how to open it the first time</a>.
 </p>
 
 <br>
@@ -44,7 +45,7 @@
 <summary><b>On a Mac</b></summary>
 <br>
 
-For Macs with Apple silicon and macOS 14 or newer. This is a first version, tested on Macs but not yet in daily use, so expect a rough edge or two. It has a window of its own instead of sitting inside Spotify's.
+For Macs with Apple silicon and macOS 14 or newer. This is a first version, tested on Macs but not yet in daily use, so expect a rough edge or two. It sits over Spotify's window, and folds into a small button in the corner.
 
 1. **[Download it](../../releases/latest/download/Lilt-mac.zip),** open the zip and move Lilt to Applications.
 2. **Open Lilt.** The Mac says it can't check it, because Lilt isn't registered with Apple. Press **Done**.

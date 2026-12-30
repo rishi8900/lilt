@@ -3,6 +3,13 @@
 <!-- Written for friends, in plain words. The newest version goes first and starts with a
 line such as "## 0.4.0". The app shows these lines after an update, as plain text. -->
 
+## 0.4.3
+
+- On a Mac, Lilt now sits right over Spotify's window and follows it, instead of having a window of its own.
+- On a Mac, fold the lyrics into a small button when you want to browse, and find Lilt in the menu bar.
+- The download page has a button for Macs. The Mac version doesn't update itself yet, so download it again to get this one.
+- Nothing changes on Windows this time.
+
 ## 0.4.2
 
 - The background now moves smoothly, in step with your screen.
